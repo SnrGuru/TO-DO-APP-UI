@@ -1,0 +1,1109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    border: none;
+}
+:root{
+    --iconColor: rgba(255, 255, 255, 0.575);
+    --fadedH3Text: rgba(0, 0, 0, 0.374);
+    --borderLight: 1px solid rgba(105, 108, 105, 0.123);
+    --borderMedium: 2px solid rgba(0, 0, 0, 0.276);
+    --bottomBorder: 5px solid rgba(105, 108, 105, 0.123);
+    --bottomBorderLight: 2px solid rgba(105, 108, 105, 0.123);
+    --shadow: 8px 8px 48px rgba(0,0,0,0.1);
+    --shadowDark: 8px 8px 48px rgba(0,0,0,0.2);
+    --borderButton: 1px solid rgba(128, 128, 128, 0.387);
+    --lightP: rgba(0, 0, 0, 0.359);
+    --MediumP: rgba(0, 0, 0, 0.628);
+    --iconColorDark:rgba(0,0,0.466);
+    --iconColorMedium:rgba(0, 0, 0, 0.359);
+    --gray: rgba(218, 218, 218, 0.365);
+    --iconFont: 1rem;
+    --iconWeight: 500;
+}
+.body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+}
+
+.sidebar-section {
+    width: 25%;
+    height: 150vh;
+    min-width:20rem;
+    background-color:#fff;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+}
+.iconOnly {
+    width: 15%;
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: black;
+    padding: 1.5rem 0;
+}
+.iconTop {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 2rem;
+    padding-top: 1rem 0;
+}
+.icon i{
+    color: var(--iconColor);
+    cursor: pointer;
+}
+.icon i:hover{
+    font-size: 1.5rem;
+    color: white;
+    cursor: pointer;
+}
+.icon i:active{
+    font-size: 1.5rem;
+    background-color: green;
+    cursor: pointer;
+    border-radius: 15rem;
+    padding: 0.3rem;
+}
+.textOnly {
+    width: 75%;
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    padding: 1.5rem;
+}
+.texTop {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 1rem;
+}
+.sidebarHeader {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.sidebarHeader h1 {
+    width: clamp (1rem, 1vw + 1rem, 2.5rem);
+}
+.sidebarHeader i {
+    color: var(--iconColorDark);
+    cursor: pointer;
+    background-color: var(--gray);
+    padding: 0.5rem 1rem;
+    border-radius: 5rem;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: var(--iconFont);
+    font-weight: var(--iconWeight);
+}
+.sidebarHeader i:hover {
+    color: white;
+    background-color: green;
+    cursor: pointer;
+}
+.sidebarHeader i:active {
+    color: white;
+    background-color: darkgreen;
+    cursor: pointer;
+}
+
+.team {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.projectBox {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 1rem;
+}
+.projectColumn {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.projectItems {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 1rem;
+    padding-left: 2rem;
+    border-left: var(--borderMedium);
+}
+.projectItems p {
+    color: var(--lightP);
+}
+.projectItems p:hover {
+    cursor: pointer;
+    font-weight: 500;
+    padding: 0.3rem;
+    border: var(--borderLight);
+    border-radius: 0.5rem;
+    background-color: var(--gray);
+    transform: all 0.3s ease-out;
+}
+.projectItems p:active {
+    color: black;
+    cursor: pointer;
+    font-weight: 500;
+    padding: 0.3rem;
+    border: var(--borderLight);
+    border-radius: 0.5rem;
+    background-color: var(--gray);
+    transform: all 0.3s ease-out;
+}
+.taskBox {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 1rem;
+}
+.taskColumn {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.taskItems {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 1rem;
+    padding-left: 2rem;
+    border-left: var(--borderMedium);
+}
+.taskItems p {
+    color: var(--lightP);
+}
+.taskItems p:hover {
+    cursor: pointer;
+    font-weight: 500;
+    padding: 0.3rem;
+    border: var(--borderLight);
+    border-radius: 0.5rem;
+    background-color: var(--gray);
+    transform: all 0.3s ease-out;
+}
+.taskItems p:active {
+    color: black;
+    cursor: pointer;
+    font-weight: 500;
+    padding: 0.3rem;
+    border: var(--borderLight);
+    border-radius: 0.5rem;
+    background-color: var(--gray);
+    transform: all 0.3s ease-out;
+}
+.mColumn, .rColumn {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.rBox, .mBox {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.textOnly h3 {
+    font-weight: 600;
+    font-size: 1rem;
+}
+.fade {
+    color: var(--fadedH3Text);
+}
+.team i, .rBox i, .mBox i {
+    color: var(--iconColorMedium);
+}
+.team i:active, .rBox i:active, .mBox i:active {
+    color: var(--iconColorDark);
+}
+.textBottom {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: start;
+    background-color: var(--gray);
+    border-radius: 5rem;
+    padding: 0.05rem 0;
+}
+
+.lightBtn button {
+    width: 100%;
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: 0.5rem 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    column-gap: 1rem;
+    color: var(--iconColorMedium);
+}
+.lightBtn button:hover {
+    width: 100%;
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: 0.5rem 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    column-gap: 1rem;
+    color: black;
+    cursor: pointer;
+}
+.lightBtn button:active {
+    width: 100%;
+    background-color: black;
+    border-radius: 1rem;
+    padding: 0.5rem 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+}
+.darkBtn button {
+   width: 70%;
+    border-radius: 1rem;
+    padding: 0.5rem 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    column-gap: 0.5rem;
+    border: none;
+    background: transparent;
+    color: var(--iconColorMedium);
+}
+.darkBtn button:hover {
+    width: 70%;
+    border-radius: 1rem;
+    padding: 0.5rem 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color:white;
+    cursor: pointer;
+}
+.darkBtn button:active {
+    width: 70%;
+    border-radius: 1rem;
+    padding: 0.5rem 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color:orange;
+    cursor: pointer;
+    font-size: 1rem;
+}
+.main-section {
+    width: 75%;
+    height: 150vh;
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 2rem;
+}
+
+/* Hamburger button base (hidden on desktop, shown on mobile/tablet) */
+.hamburger {
+    display: none; /* default: hidden on large screens */
+    cursor: pointer;
+    color: var(--iconColor);
+    background: transparent;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+/* Collapsed state for textOnly: hide with smooth opacity transition */
+.textOnly {
+    transition: opacity 200ms ease, transform 200ms ease, visibility 200ms;
+}
+.textOnly.collapsed {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-0.25rem);
+    height: 0 !important;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* Ensure hamburger is visible on mobile and tablet breakpoints */
+@media (max-width: 600px) {
+    .hamburger { display: flex; }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+    .hamburger { display: flex; }
+}
+.header {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+.headerLeft {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: 0.5rem;
+}
+.headerLeft img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    outline: none;
+    border: none;
+    cursor: pointer;
+
+}
+.profile img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+.date {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+}
+.headerRight {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: 1rem;
+    position: relative;
+}
+.fa-circle {
+    position: absolute;
+    top: 0.5rem;
+    left: 3rem;
+    font-size: 0.5rem;
+    color: rgba(255, 0, 0, 0.706);
+}
+.title {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: var(--bottomBorder);
+    position: relative;
+}
+.titleLeft {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: 0.8rem;
+}
+.board {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: 0.2rem;
+    font-size: 0.9rem;
+    position: relative;
+}
+.boardText::after {
+    content: '';
+    background-color: rgba(0, 0, 0, 0.797);
+    position: absolute;
+    bottom: -1.2rem;
+    left: 0;
+    width: 100%;
+    height: 0.1rem;
+    padding: 0.1rem;
+}
+.addNew {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 0.2rem;
+}
+.addNew i {
+    color: var(--iconColorMedium);
+    font-size: 0.8rem;
+    background-color: var(--gray);
+    padding: 0.1rem 0.3rem;
+    border-radius: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: var(--borderLight);
+}
+
+.addNew i:active {
+    color: var(--iconColorMedium);
+    cursor: pointer;
+    font-size: 0.8rem;
+    background-color: #fff;
+    padding: 0.1rem 0.3rem;
+    border-radius: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: var(--borderLight);
+}
+.titleRight {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: 1rem;
+}
+.titleRight select {
+    width: 20px;
+    height: 20px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+.titleRight select:active {
+    width: 20px;
+    height: 20px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.ctaBtn button {
+    background-color: rgba(39, 74, 191, 0.825);
+    border: var(--borderButton);
+    border-radius: 1rem;
+    padding: 0.5rem 1.5rem;
+    color: #f5f5f5;
+    font-weight: 600;
+}
+.ctaBtn button:hover {
+    background-color: rgb(32, 70, 193);
+    border: var(--borderButton);
+    border-radius: 1rem;
+    padding: 0.5rem 1.5rem;
+    color: white;
+}
+.ctaBtn button:active {
+    background-color: rgb(21, 59, 183);
+    border: var(--borderButton);
+    border-radius: 1rem;
+    padding: 0.5rem 1.5rem;
+    cursor: pointer;
+}
+.task-section {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: 1rem;
+}
+.columnSlide {
+    width: 35%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 0.5rem;
+    margin: 1rem 0;
+    border: 2px dashed var(--lightP);
+    padding: 1rem;
+    border-radius: 1.5rem;
+}
+.card {
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 1.5rem;
+    row-gap: 2.5rem;
+    box-shadow: var(--shadow);
+}
+.blank {
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    border: 1.5px dashed var(--lightP);
+}
+.blank p {
+    color: var(--lightP);
+}
+.card:hover {
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 1.5rem;
+    row-gap: 2.5rem;
+    box-shadow: var(--shadowDark);
+}
+.card:active {
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 1.5rem;
+    row-gap: 2.5rem;
+    position: relative;
+    bottom: 0.5rem;
+    left: 2rem;
+    box-shadow: var(--shadowDark);
+    cursor: grab;
+    }
+.flip:hover {
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 1.5rem;
+    row-gap: 2.5rem;
+    box-shadow: var(--shadow);
+    box-shadow: var(--shadowDark);
+}
+.flip:active {
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 1.5rem;
+    row-gap: 2.5rem;
+    box-shadow: var(--shadow);
+    position: relative;
+    left: 4rem;
+    box-shadow: var(--shadowDark);
+    cursor: grab;
+    }
+.colSlideHeader {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.div {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: 0.2rem;
+}
+.colSlideHeader label {
+    font-size: 1rem;
+    color: var(--lightP);
+    font-weight: 600;
+}
+.colSlideHeader i {
+    color: var(--iconColorMedium);
+    font-size: 0.8rem;
+    background-color: var(--gray);
+    padding: 0.1rem 0.3rem;
+    border-radius: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: var(--borderLight);
+}
+
+.colSlideHeader i:active {
+    color: var(--iconColorMedium);
+    cursor: pointer;
+    font-size: 0.8rem;
+    background-color: #fff;
+    padding: 0.1rem 0.3rem;
+    border-radius: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: var(--borderLight);
+}
+
+.card p {
+    color: var(--lightP);
+}
+.cUp {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+}
+.progress {
+    display: flex;
+    column-gap: 0.2rem;
+}
+.cMid {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    border-bottom: var(--bottomBorder);
+    padding-bottom: 0.1rem;
+    position: relative;
+}
+.cMid::after {
+    content: ' ';
+    background-color: rgb(220, 165, 69);
+    width: 70%;
+    height: 0.1rem;
+    padding: 0.1rem 0;
+    position: absolute;
+    bottom: -0.3rem;
+    left: 0;
+}
+.row1::after {
+    content: ' ';
+    background-color: rgb(220, 165, 69);
+    width: 50%;
+    height: 0.1rem;
+    padding: 0.1rem 0;
+    position: absolute;
+    bottom: -0.3rem;
+    left: 0;
+}
+.row2::after {
+    content: ' ';
+    background-color: red;
+    width: 30%;
+    height: 0.1rem;
+    padding: 0.1rem 0;
+    position: absolute;
+    bottom: -0.3rem;
+    left: 0;
+}
+.row3::after {
+    content: ' ';
+    background-color: red;
+    width: 20%;
+    height: 0.1rem;
+    padding: 0.1rem 0;
+    position: absolute;
+    bottom: -0.3rem;
+    left: 0;
+}
+.green::after {
+    content: ' ';
+    background-color: green;
+    width: 100%;
+    height: 0.1rem;
+    padding: 0.1rem 0;
+    position: absolute;
+    bottom: -0.3rem;
+    left: 0;
+}
+.cDown {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    position: relative;
+}
+.cDown p {
+    color: rgba(255, 0, 0, 0.388);
+}
+.carDate {
+    background-color: rgba(255, 192, 203, 0.502);
+    border-radius: 1rem;
+    padding: 0.2rem 0.5rem;
+}
+.more {
+    font-size: 0.5rem;
+    background-color:#f5f5f5;
+    border-radius: 1rem;
+    padding: 0.5rem 0.2rem;
+    font-size: 0.4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: var(--borderLight);
+    position: absolute;
+    left: 19rem;
+}
+.flip {
+    position: relative;
+    bottom: 1.5rem;
+    left: 2rem;
+}
+.cUp i {
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: 0.1rem 0.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1.7px solid rgba(128, 128, 128, 0.343);
+}
+.card i {
+    color: var(--iconColorMedium);
+}
+.card h2 {
+    color: rgba(0, 0, 0, 0.639);
+}
+.card span {
+    font-weight: 600;
+}
+
+.avartars img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 2rem;
+}
+.dp {
+    position: absolute;
+    left: 18rem;
+}
+.dp2 {
+    position: absolute;
+    left: 17rem;
+}
+.dp1 {
+    position: absolute;
+    left: 16rem;
+}
+
+@media screen and (max-width: 1140px) {
+    .sidebar-section {
+        width: 30%;
+        min-width: 18rem;
+    }
+    
+    .main-section {
+        width: 70%;
+        height: auto;
+        padding: 1.5rem;
+    }
+
+    .task-section {
+        flex-wrap: wrap;
+    }
+
+    .columnSlide {
+        width: 45%;
+    }
+
+    .card {
+        height: auto;
+        min-height: 25vh;
+    }
+
+    .more {
+        left: 16rem;
+    }
+
+    .dp { left: 15rem; }
+    .dp2 { left: 14rem; }
+    .dp1 { left: 13rem; }
+
+    /* Make iconOnly and hamburger inline (horizontal) on tablet screens */
+    .sidebar-section {
+        width: 100%;
+        min-width: 100%;
+        position: relative;
+    }
+
+    .iconOnly {
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        padding: 0.75rem 0.5rem;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .iconTop {
+        flex-direction: row;
+        gap: 0.75rem;
+        padding: 0;
+    }
+
+    /* Ensure hamburger is visible on tablet and sits inline */
+    .hamburger { display: flex; }
+
+    /* Offset the textOnly and main content below the fixed top bar */
+    .textOnly {
+        margin-top: 3.8rem;
+        padding: 1rem;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .main-section {
+        width: 100%;
+        margin-top: 3.8rem;
+        padding: 1rem;
+    }
+}
+
+/* Tablet: stack main content vertically under the merged top bar */
+@media screen and (max-width: 1140px) {
+    /* Put the entire layout into a column so the top bar (sidebar) sits above main content */
+    .body {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /* Ensure main section is a vertical flex container and fills available width */
+    .main-section {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 3.8rem; /* keeps space for the fixed top bar */
+        padding: 1rem;
+    }
+
+    /* Stack task columns vertically for clearer reading on tablet */
+    .task-section {
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    /* Make each column take full width so they stack as rows */
+    .columnSlide {
+        width: 100%;
+    }
+
+    /* Allow project columns to wrap and remove large indents */
+    .projectColumn {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .projectItems {
+        padding-left: 0.5rem;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .body {
+        flex-direction: column;
+    }
+
+    .sidebar-section {
+        width: 100%;
+        height: auto;
+        min-width: 100%;
+        position: relative;
+    }
+
+    .iconOnly {
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        padding: 1rem;
+        position: fixed;
+        top: 0;
+        z-index: 100;
+    }
+
+    .iconTop {
+        flex-direction: row;
+        padding: 0;
+        gap: 1rem;
+    }
+
+    .textOnly {
+        margin-top: 4rem;
+        padding: 1rem;
+    }
+
+    .projectBox {
+        margin-top: 1rem;
+    }
+
+    .projectColumn {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .projectItems {
+        padding-left: 1rem;
+        margin-top: 0.5rem;
+    }
+
+    .main-section {
+        width: 100%;
+        margin-top: 4rem;
+        padding: 1rem;
+    }
+
+    .task-section {
+        flex-direction: column;
+    }
+
+    .columnSlide {
+        width: 100%;
+    }
+
+    .card {
+        height: auto;
+        min-height: 20vh;
+    }
+
+    .more {
+        left: 85%;
+    }
+
+    .dp { left: 80%; }
+    .dp2 { left: 75%; }
+    .dp1 { left: 70%; }
+
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    .title {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    .titleRight {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
+
+/* Tablet: show columns side-by-side then wrap (match screenshot) */
+@media screen and (max-width: 1140px) {
+    /* keep top bar fixed and layout columnar at the top level */
+    .body { flex-direction: column; }
+
+    /* Task section should lay out columns horizontally and wrap when needed */
+    .task-section {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    /* Target three-column layout on wider tablets; subtract gap space so columns fit */
+    .columnSlide {
+        flex: 0 1 calc(33.333% - 0.75rem);
+        width: calc(33.333% - 0.75rem);
+        min-width: 260px; /* ensures readable column width, will wrap if viewport shrinks */
+    }
+
+    /* When tablet is narrower, switch to two columns */
+    @media screen and (max-width: 900px) {
+        .columnSlide {
+            flex: 0 1 calc(50% - 0.5rem);
+            width: calc(50% - 0.5rem);
+            min-width: 240px;
+        }
+    }
+
+    /* On small tablets / large phones, stack columns vertically */
+    @media screen and (max-width: 700px) {
+        .columnSlide {
+            flex: 0 1 100%;
+            width: 100%;
+            min-width: 0;
+        }
+    }
+
+    /* Tweak card min-heights for better vertical rhythm */
+    .card { min-height: 18vh; }
+}
+
+/* (script copy removed — script now inlined in index.html) */

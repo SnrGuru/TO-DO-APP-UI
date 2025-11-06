@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <main class="body">
+        <section class="sidebar-section">
+            <div class="iconOnly">
+                <!-- Hamburger Menu Button -->
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="iconTop">
+                    <div class="icon">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-solid fa-window-restore"></i>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-brands fa-microsoft"></i>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-solid fa-calendar-days"></i>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-solid fa-square-poll-vertical"></i>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-solid fa-map"></i>
+                    </div>
+
+                </div>
+                <div class="iconBotton">
+                    <div class="icon">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="textOnly">
+                <div class="texTop">
+                     <div class="sidebarHeader">
+                        <div> <h1>Projects</h1></div>
+                        <div><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="team">
+                        <h3 class="fade">Team</h3>
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                    <div class="projectBox">
+                        <div class="projectColumn">
+                            <h3>Projects</h3>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+                        <div class="projectItems">
+                            <p>All projects (3)</p>
+                            <p>Design system</p>
+                            <p>Wireframes</p>
+                            <p>User flow</p>
+                            <p>Ux research</p>
+                        </div>
+                        <div class="taskBox">
+                            <div class="taskColumn">
+                                <h3>Tasks</h3>
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+                            <div class="taskItems">
+                                <p>All task (11)</p>
+                                <p>To do (5)</p>
+                                <p>In progress (3)</p>
+                                <p>Done (3)</p>
+                            </div>
+                        </div>
+                        <div class="rBox">
+                            <div class="rColumn">
+                                <h3 class="fade">Reminders</h3>
+                                <i class="fa-solid fa-angle-right"></i>
+                            </div>
+                        </div>
+                        <div class="mBox">
+                            <div class="mColumn">
+                                <h3 class="fade">Messengers</h3>
+                                <i class="fa-solid fa-angle-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="textBottom">
+                    <div class="lightBtn">
+                        
+                        <button>
+                            <i class="fa-solid fa-sun"></i> Light
+                        </button>
+                    </div>
+                    <div class="darkBtn">
+                        <button>
+                            <i class="fa-solid fa-moon"></i> Dark
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="main-section">
+            <div class="header">
+                <div class="headerLeft">
+                    <h2>Welcome back, Snr Guru</h2>
+                    <img src="/Images/bye.png" alt="">
+                </div>
+                <div class="headerRight">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <i class="fa-regular fa-bell"></i>
+                    <i class="fa-solid fa-circle"></i>
+                    <div class="date">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <p>10 Oct 2025</p>
+                    </div>
+                    <div class="profile">
+                        <img src="/Images/dp7.avif" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="title">
+                <div class="titleLeft">
+                    <div class="board">
+                         <i class="fa-solid fa-rectangle-list"></i>
+                         <h3 class="boardText">Board view</h3>
+                    </div>
+                    <div class="addNew">
+                        <a href="#"><i class="fa-solid fa-plus"></i></a>
+                        <p>Add View</p>
+                    </div>
+                </div>
+                <div class="titleRight">
+                    <div class="filterOpt">
+                            <label for="">Filter</label>
+                            <select name="" id="">
+                                <option value="By Team">By Team</option>
+                                <option value="By Project">By Project</option>
+                                <option value="By Task">By Task</option>
+                            </select>
+                    </div>
+                    <div class="sortOpt">
+                        <label for="">Sort</label>
+                        <select name="" id="">
+                            <option value="New">New</option>
+                            <option value="Started">Started</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Completed">Completed</option>
+                        </select>
+                    </div>
+                    <div class="ctaBtn">
+                        <button type="button">New Template</button>
+                    </div>
+                </div>
+            </div>
+            <div class="task-section">
+                <div class="columnSlide">
+                    <div class="colSlideHeader">
+                        <label>To do (4)</label>
+                        <div class="div">
+                            <i class="fa-solid fa-plus"></i>
+                            <h3>Add new task</h3>
+                        </div>
+                    </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Design new UI presentation</h2>
+                                    <p>Dribble marketting</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>7/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">20 Oct 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="card flip">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Design mobile screens</h2>
+                                    <p>Dropbox mobile app</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid row1">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>5/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">25 Oct 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Add more UI/UX mockups</h2>
+                                    <p>Pinterest promotion</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid row2">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>3/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">30 Oct 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Create a tweet and promote</h2>
+                                    <p>Twitter marketting</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid row3">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>2/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">30 Oct 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp2.avif" class="dp">
+                                    <img src="/Images/dp4.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                </div>
+                <div class="columnSlide">
+                    <div class="colSlideHeader">
+                        <label>In progress (4)</label>
+                        <div class="div">
+                            <i class="fa-solid fa-plus"></i>
+                            <h3>Add new task</h3>
+                        </div>
+                    </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Design system update</h2>
+                                    <p>Oreo website project</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid row2">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>2/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">10 Nov 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Create brand guideline</h2>
+                                    <p>Oreo marketting project</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid row1">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>5/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">25 Nov 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Wireframes for iOS app</h2>
+                                    <p>Oreo iOS app project</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid row3">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>2/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">30 Nov 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Create UI for layout</h2>
+                                    <p>Crypto mobile app</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid row3">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>2/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">30 Oct 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp2.avif" class="dp">
+                                    <img src="/Images/dp4.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                </div>
+                <div class="columnSlide">
+                    <div class="colSlideHeader">
+                        <label>Done (3)</label>
+                        <div class="div">
+                            <i class="fa-solid fa-plus"></i>
+                            <h3>Add new task</h3>
+                        </div>
+                    </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Add product to the market</h2>
+                                    <p>Ui8 marketplace</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid green">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>10/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">10 June 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Launch product promotion</h2>
+                                    <p>kickstarter campaign</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid green">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>10/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">25 July 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="cUp">
+                                <div>
+                                    <h2>Make twitter banner</h2>
+                                    <p>Twitter marketting</p>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="cMid green">
+                               <div class="progress">
+                                 <i class="fa-solid fa-list-ul"></i>
+                                <p>Progress</p>
+                               </div>
+                                <span>10/10</span>
+                            </div>
+                            <div class="cDown">
+                                <p class="carDate">30 Aug 2025</p>
+                                <div class="avartars">
+                                    <img src="/Images/dp.avif" class="dp">
+                                    <img src="/Images/dp1.avif" class="dp1">
+                                    <img src="/Images/dp7.avif" class="dp2">
+                                    <div class="more">
+                                        <i class="fa-solid fa-plus"></i>
+                                        <i class="fa-solid fa-2"></i>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                        </div>
+                        <div class="blank">
+                            <p>Drag your task here...</p>
+                        </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Inline JavaScript for hamburger menu (moved from script.js) -->
+    <script>
+    // Hamburger menu functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        // Defensive cleanup: remove any stray text nodes that contain the JS snippet
+        // This helps if the JS file content accidentally appears as visible text in the DOM.
+        (function removeStrayJsText() {
+            try {
+                const needle = 'Hamburger menu functionality';
+                const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+                const nodesToRemove = [];
+                let n;
+                while ((n = walker.nextNode())) {
+                    if (n.nodeValue && n.nodeValue.indexOf(needle) !== -1) {
+                        nodesToRemove.push(n);
+                    }
+                }
+                nodesToRemove.forEach(t => { if (t.parentNode) t.parentNode.removeChild(t); });
+                // also attempt a slightly broader match for the phrase 'document.addEventListener' in case
+                // the snippet was pasted without the exact comment line
+                if (nodesToRemove.length === 0) {
+                    const walker2 = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
+                    const toRemove2 = [];
+                    let m;
+                    while ((m = walker2.nextNode())) {
+                        if (m.nodeValue && m.nodeValue.indexOf('document.addEventListener') !== -1) toRemove2.push(m);
+                    }
+                    toRemove2.forEach(t => { if (t.parentNode) t.parentNode.removeChild(t); });
+                }
+            } catch (err) {
+                // fail silently -- this is a defensive helper
+                console.debug('cleanup helper error', err);
+            }
+        })();
+        const hamburger = document.querySelector('.hamburger');
+        const textOnly = document.querySelector('.textOnly');
+
+        // Toggle menu when hamburger is clicked — use 'collapsed' class to match CSS
+        if (hamburger && textOnly) {
+            hamburger.addEventListener('click', (e) => {
+                e.stopPropagation();
+                textOnly.classList.toggle('collapsed');
+                // update aria-expanded on the hamburger for accessibility
+                const expanded = textOnly.classList.contains('collapsed') ? 'false' : 'true';
+                hamburger.setAttribute('aria-expanded', expanded);
+            });
+
+            // Close menu when clicking outside (on mobile/tablet)
+            document.addEventListener('click', (e) => {
+                if (!textOnly.contains(e.target) && !hamburger.contains(e.target)) {
+                    textOnly.classList.add('collapsed');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                }
+            });
+
+            // Prevent clicks inside menu from closing it
+            textOnly.addEventListener('click', (e) => {
+                e.stopPropagation();
+            });
+        }
+    });
+    </script>
+</body>
+</html>
+               
